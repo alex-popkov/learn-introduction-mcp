@@ -27,7 +27,6 @@ def read_document(
     return docs[doc_id]
 
 
-# TODO: Write a tool to edit a doc
 @mcp.tool(
     name="edit_doc_contents",
     description="Edit a document by replacing a string in the documents content with a new string."
